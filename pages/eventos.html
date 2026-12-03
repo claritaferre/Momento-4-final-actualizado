@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos - Creadores de la moda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/stylesheets.css">
+</head>
+<body>
+    <header>
+        <div class="contenedor barra">
+            <a class="logo" href="../index.html"><span>CM</span> Creadores de la moda</a>
+            <nav class="explorer" aria-label="Principal">
+                <ul>
+                    <li><a href="../index.html">inicio</a></li>
+                    <li><a href="biografias.html">biografías</a></li>
+                    <li><a href="noticias.html">noticias</a></li>
+                    <li><a href="eventos.html" class="activo">eventos</a></li>
+                    <li><a href="nosotros.html">sobre nosotros</a></li>
+                    <li><a href="contactos.html">contacto</a></li>
+                    <li><a href="portfolio.html">portfolio</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ENCABEZADO -->
+        <section class="cabecera-pagina cabecera-oscura fondo-oscuro">
+            <div class="contenedor">
+                <span class="etiqueta">Agenda</span>
+                <h1>Próximos eventos</h1>
+                <p>Desfiles, charlas, ferias y talleres para conocer de cerca a los creadores de la moda.</p>
+            </div>
+        </section>
+
+        <section class="fondo-oscuro" style="padding-top:0;">
+            <div class="contenedor">
+                <!-- EVENTO PRINCIPAL -->
+                <article class="proximo">
+                    <img src="..../img/eventos.jpg" alt="Feria de diseño de autor">
+                    <div class="texto">
+                        <span class="etiqueta-oscura" style="align-self:flex-start; margin-bottom:14px;">Evento destacado</span>
+                        <h2>Feria de diseño de autor</h2>
+                        <div class="datos-evento">
+                            <span>📅 Sábado 12 de diciembre</span>
+                            <span>🕒 14:00 a 21:00 hs</span>
+                            <span>📍 Buenos Aires</span>
+                        </div>
+                        <p>Más de 40 marcas independientes reunidas en un solo lugar: indumentaria, accesorios y textiles hechos por sus propios creadores. Entrada libre y gratuita.</p>
+                        <div><a class="boton" href="contactos.html">Quiero participar</a></div>
+                    </div>
+                </article>
+
+                <!-- LISTA POR MES -->
+                <h2 class="mes">Diciembre 2026</h2>
+                <article class="tarjeta-evento">
+                    <span class="fecha"><strong>12</strong><small>DIC</small></span>
+                    <div><h3>Feria de diseño de autor</h3><p>Marcas independientes, música en vivo y charlas abiertas.</p></div>
+                    <span class="etiqueta-oscura">Feria</span>
+                </article>
+                <article class="tarjeta-evento">
+                    <span class="fecha"><strong>17</strong><small>DIC</small></span>
+                    <div><h3>Charla: moda y sustentabilidad</h3><p>Cómo producir con menos impacto: materiales, procesos y consumo responsable.</p></div>
+                    <span class="etiqueta-oscura">Charla</span>
+                </article>
+                <article class="tarjeta-evento">
+                    <span class="fecha"><strong>19</strong><small>DIC</small></span>
+                    <div><h3>Desfile de diseñadores independientes</h3><p>Nuevas colecciones de creadores emergentes sobre la pasarela.</p></div>
+                    <span class="etiqueta-oscura">Desfile</span>
+                </article>
+
+                <h2 class="mes">Enero 2027</h2>
+                <article class="tarjeta-evento">
+                    <span class="fecha"><strong>14</strong><small>ENE</small></span>
+                    <div><h3>Taller: ilustración de moda</h3><p>Aprendé a bocetar figurines y a transmitir una idea de colección.</p></div>
+                    <span class="etiqueta-oscura">Taller</span>
+                </article>
+                <article class="tarjeta-evento">
+                    <span class="fecha"><strong>21</strong><small>ENE</small></span>
+                    <div><h3>Mesa redonda: los creadores cuentan su historia</h3><p>Diseñadores de distintas generaciones conversan sobre su camino.</p></div>
+                    <span class="etiqueta-oscura">Charla</span>
+                </article>
+
+                <h2 class="mes">Febrero 2027</h2>
+                <article class="tarjeta-evento">
+                    <span class="fecha"><strong>06</strong><small>FEB</small></span>
+                    <div><h3>Muestra: moda en imágenes</h3><p>Exposición de fotografía, moodboards y diseño gráfico de campañas.</p></div>
+                    <span class="etiqueta-oscura">Muestra</span>
+                </article>
+                <article class="tarjeta-evento">
+                    <span class="fecha"><strong>20</strong><small>FEB</small></span>
+                    <div><h3>Semana de la moda: jornada de apertura</h3><p>Recorrido por las primeras presentaciones de la temporada.</p></div>
+                    <span class="etiqueta-oscura">Desfile</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- INFORMACIÓN ÚTIL -->
+        <section class="fondo-arena">
+            <div class="contenedor">
+                <h2 class="titulo">Antes de ir</h2>
+                <div class="info-eventos">
+                    <div><h3>Entradas</h3><p>La mayoría de los eventos son gratuitos. En los talleres hay cupos limitados y se reserva por mail.</p></div>
+                    <div><h3>Cómo llegar</h3><p>Te enviamos la dirección exacta y el mapa un día antes de cada evento.</p></div>
+                    <div><h3>Sumá tu evento</h3><p>¿Organizás un desfile, feria o muestra? <a href="contactos.html"><strong>Escribinos</strong></a> y lo publicamos.</p></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="contenedor">
+            <p class="logo"><span>CM</span> Creadores de la moda</p>
+            <ul>
+                <li><a href="../index.html">inicio</a></li>
+                <li><a href="nosotros.html">nosotros</a></li>
+                <li><a href="contactos.html">contacto</a></li>
+                <li><a href="portfolio.html">portfolio</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
